@@ -12,7 +12,7 @@ This independent release is signed locally and hasn’t been notarized by Apple.
 
 Open the disk image, drag iNotch into Applications, then launch it from there. If macOS blocks it because the developer can’t be verified, only proceed if you trust the source and have verified the download. In System Settings → Privacy & Security, look for Open Anyway next to iNotch. Stop if macOS reports malware or a damaged app.
 
-[Apple’s installation guidance](https://support.apple.com/en-us/102445)
+[Illustrated installation guide](https://p26jn5hrwm-art.github.io/iNotch/#install)
 
 **SHA-256**
 

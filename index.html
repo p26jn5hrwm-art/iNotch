@@ -7,7 +7,7 @@
 <meta name="description" content="Music, timers and device controls in your Mac's notch. Free for Apple silicon Macs running macOS 15 or later.">
 <link rel="icon" href="media/icon.png">
 <title>iNotch for Mac</title>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?guide=2">
 <link rel="preload" href="scroll/000.webp" as="image">
 </head><body id="home">
 <nav aria-label="Main"><div class="navin"><a class="brand" href="#home"><img src="media/icon.png" alt="">iNotch</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="pill" href="#download">Get iNotch</a></div><div class="meter"></div></nav>
@@ -47,18 +47,28 @@
 <div id="install" class="guide">
 <h3>Opening iNotch for the first time</h3>
 <p>This independent release is signed locally and hasn’t been notarized by Apple. macOS may block it on first launch.</p>
+<p class="stop">Stop if macOS reports malware or says the app is damaged. Only continue if you trust the source and have verified the download.</p>
 <ol>
-<li>Open the <strong>DMG</strong>, drag iNotch into <strong>Applications</strong>, then open it from there.</li>
-<li>If you see <strong>“iNotch” Not Opened</strong> because Apple couldn’t verify it, click <strong>Done</strong>. Continue only if you trust the source and have verified the download.</li>
-<li>Go to <strong>System Settings → Privacy &amp; Security</strong>. Scroll to Security, click <strong>Open Anyway</strong> beside iNotch if available, then confirm.</li>
+<li>Open the <strong>DMG</strong>, drag iNotch into <strong>Applications</strong>, then double-click iNotch there.</li>
+<li>If Apple says it couldn’t verify iNotch, click <strong>Done</strong>. Open the <strong>Apple menu</strong> in the top-left corner of your Mac and choose <strong>System Settings</strong>.</li>
+<li>Select <strong>Privacy &amp; Security</strong> in the sidebar. Scroll down to <strong>Security</strong> on the right. Find the message about iNotch and click <strong>Open Anyway</strong>.
+<figure class="settings-demo" aria-label="Illustration of the Open Anyway button beside the blocked iNotch message">
+<figcaption>Example · System Settings</figcaption>
+<div class="settings-window" aria-hidden="true">
+<div class="settings-side"><div class="traffic"></div><span>General</span><span>Accessibility</span><span class="chosen">Privacy &amp; Security</span></div>
+<div class="settings-content"><b>Privacy &amp; Security</b><div class="subhead">Security</div>
+<div class="mac-row"><span>“iNotch” was blocked to protect your Mac.</span><span class="example-action">Open Anyway</span></div></div>
+</div></figure>
+</li>
+<li>When the alert returns, check that it names <strong>iNotch</strong>. Click <strong>Open Anyway</strong> or <strong>Open</strong> and authenticate on your Mac if asked.</li>
 </ol>
-<p class="stop">If macOS reports malware or says the app is damaged, stop. Don’t override that warning.</p>
+<p><strong>Don’t see Open Anyway?</strong> Try opening iNotch from Applications again, then return to Privacy &amp; Security. A school or work Mac may restrict this option.</p>
 <details><summary>Verify your download</summary>
 <p>In Terminal, type <code>shasum -a 256</code> followed by a space. Drag the downloaded DMG into Terminal and press Return. Compare the first 64 characters with the SHA-256 below. If they differ, don’t open the file.</p>
 <code class="digest">a2b80b38f633c9d0e7fc664445aec51d9f8a04fdf91b5b0a3f24e688b45886f4</code>
 <p>A match checks file integrity. It can’t guarantee the app is safe.</p>
 </details>
-<a href="https://support.apple.com/en-us/102445">Apple’s guide to opening apps ↗</a>
+
 </div>
 <a href="#home" class="back">Back to the top ↑</a></section>
 </main><footer>iNotch is an independent app. Unaffiliated with Apple or Spotify. <a href="https://github.com/p26jn5hrwm-art/iNotch/releases">GitHub releases</a></footer>
