@@ -34,17 +34,33 @@
 </div></div>
 <section id="faq"><h2>Good to know.</h2>
 <details><summary>Will it work on my Mac?</summary><p>iNotch runs on Apple silicon Macs with macOS 15 or later. On a display without a camera notch, it sits at the top of the screen.</p></details>
-<details id="install"><summary>How do I install iNotch?</summary><p>Open the disk image, drag iNotch into Applications, then launch it from there. If macOS blocks it because the developer can’t be verified, only proceed if you trust the source and have verified the download. In System Settings → Privacy & Security, look for Open Anyway next to iNotch. Stop if macOS reports malware or a damaged app.</p><p>SHA-256 for 1.1.5</p><code>a2b80b38f633c9d0e7fc664445aec51d9f8a04fdf91b5b0a3f24e688b45886f4</code><p><a href="https://support.apple.com/en-us/102445">Apple’s guidance on opening apps</a></p></details>
+<details><summary>How do I install iNotch?</summary><p>Drag iNotch into Applications and open it from there. If Apple can’t verify the app, <a href="#install">follow the first-launch guide</a>.</p></details>
 <details><summary>Do I need Spotify?</summary><p>Only for music playback. Connect the Spotify desktop app in Music settings. Queue and Liked Songs require separate Spotify developer setup. Timers, battery alerts and indicators work independently.</p></details>
-<details><summary>Which permissions does it use?</summary><p>Automation lets iNotch control Spotify. Audio Capture drives the waveform locally. Accessibility lets iNotch handle media keys, control timers and find the Mac Screenshot recording button. You can skip these during setup and enable them later.</p></details>
+<details><summary>Which permissions does it use?</summary><p>Automation lets iNotch control Spotify. Audio Capture drives the waveform locally. Accessibility gives iNotch broad access to read and control app interfaces. It lets iNotch handle media keys, control timers and find the Mac Screenshot recording button. You can skip these during setup and enable them later.</p></details>
 <details><summary>How do I use the notch?</summary><p>Hover for a little lift. Click to expand. Move away to close. The gear opens Settings, where you can adjust the animation and choose which indicators appear.</p></details>
 <details><summary>Is iNotch free?</summary><p>Yes. Every iNotch feature is free. Third-party services such as Spotify have their own terms.</p></details>
 </section>
 <section id="download"><img src="media/icon.png" alt=""><h2>iNotch for Mac</h2>
 <p>Free · Version 1.1.5 · 4.5 MB</p>
 <div class="bar"><a class="pill" href="https://github.com/p26jn5hrwm-art/iNotch/releases/download/v1.1.5/iNotch-1.1.5.dmg">Download iNotch for Mac</a></div>
-<div class="notice">This independent release is signed locally and hasn’t been notarized by Apple. macOS may block it on first launch. <a href="#install">Installation guide</a> · <a href="https://github.com/p26jn5hrwm-art/iNotch/releases/download/v1.1.5/iNotch-1.1.5.dmg.sha256">SHA-256</a></div>
-<small>Apple silicon · macOS 15 or later</small><a href="#home" class="back">Back to the top ↑</a></section>
+<small class="compat">Apple silicon · macOS 15 or later</small>
+<div id="install" class="guide">
+<h3>Opening iNotch for the first time</h3>
+<p>This independent release is signed locally and hasn’t been notarized by Apple. macOS may block it on first launch.</p>
+<ol>
+<li>Open the <strong>DMG</strong>, drag iNotch into <strong>Applications</strong>, then open it from there.</li>
+<li>If you see <strong>“iNotch” Not Opened</strong> because Apple couldn’t verify it, click <strong>Done</strong>. Continue only if you trust the source and have verified the download.</li>
+<li>Go to <strong>System Settings → Privacy &amp; Security</strong>. Scroll to Security, click <strong>Open Anyway</strong> beside iNotch if available, then confirm.</li>
+</ol>
+<p class="stop">If macOS reports malware or says the app is damaged, stop. Don’t override that warning.</p>
+<details><summary>Verify your download</summary>
+<p>In Terminal, type <code>shasum -a 256</code> followed by a space. Drag the downloaded DMG into Terminal and press Return. Compare the first 64 characters with the SHA-256 below. If they differ, don’t open the file.</p>
+<code class="digest">a2b80b38f633c9d0e7fc664445aec51d9f8a04fdf91b5b0a3f24e688b45886f4</code>
+<p>A match checks file integrity. It can’t guarantee the app is safe.</p>
+</details>
+<a href="https://support.apple.com/en-us/102445">Apple’s guide to opening apps ↗</a>
+</div>
+<a href="#home" class="back">Back to the top ↑</a></section>
 </main><footer>iNotch is an independent app. Unaffiliated with Apple or Spotify. <a href="https://github.com/p26jn5hrwm-art/iNotch/releases">GitHub releases</a></footer>
 <dialog aria-label="iNotch film"><button aria-label="Close film">×</button><video controls playsinline preload="none" aria-label="iNotch feature demonstration with instrumental music"></video></dialog>
 <script src="motion.js"></script></body></html>

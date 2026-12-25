@@ -178,14 +178,3 @@ document.querySelectorAll('.film').forEach(b=>b.onclick=()=>{
 dialog.querySelector('button').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load()};
-
-function installation(){
- if(location.hash==='#install'){
-  const guide=document.getElementById('install')
-  guide.open=true
-  guide.scrollIntoView({block:'start'})
- }
-}
-addEventListener('hashchange',installation)
-document.querySelector('a[href="#install"]').addEventListener('click',()=>document.getElementById('install').open=true)
-installation()
